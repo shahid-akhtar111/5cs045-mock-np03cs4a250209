@@ -1,0 +1,18 @@
+h1{
+	display: flex;
+	justify-content: center;
+	color: orange;
+	text-decoration-line: underline;
+}
+
+.form1{
+	display: flex;
+	justify-content: center;
+}
+
+
+/*form{
+	display: grid;
+	grid-template-columns:repeat(2, 1fr);
+}
+*/
